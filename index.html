@@ -7,6 +7,22 @@
     <meta name="description" content="The Merkantile is a neighborhood shopping center and loft apartment community in Solvang, CA, serving the Santa Ynez Valley including Santa Ynez, Ballard, Los Olivos, and Buellton.">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/x-icon" href="Merkantile M.jpg">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D255GR2MG7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D255GR2MG7');
+
+    // Count clicks on the email link as leasing leads
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest('a[href^="mailto:"]');
+      if (link) {
+        gtag('event', 'email_click', { link_url: link.href });
+      }
+    });
+  </script>
 </head>
 <body>
     <div class="container">
